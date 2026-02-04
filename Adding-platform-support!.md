@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Adding Platform Support - Developer Guide</h1>
-<p>This guide explains how to add support for new music streaming platforms to the AI Artist Badge extension.</p>
+<p>This guide explains how to add support for new music streaming platforms to the extension.</p>
 <h2>Overview</h2>
 <p>Platform support is added by creating a content script that:</p>
 <ol>
