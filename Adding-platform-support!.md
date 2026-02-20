@@ -207,6 +207,6 @@ padding | 'auto' or '10px' | Spacing around badge
 <li>Include the platform URL pattern for the manifest</li>
 </ol>
 <hr>
-<p><strong>Need help?</strong> Check existing platform implementations in the repository for reference patterns and best practices.</p></body></html><!--EndFragment-->
+<p><strong>Need help?</strong> Check existing platform implementations in the repository for reference patterns and best practices. Note that YT music has the simplest implementation!</p></body></html><!--EndFragment-->
 </body>
 </html>
