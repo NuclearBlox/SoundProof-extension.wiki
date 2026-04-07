@@ -14,8 +14,7 @@ That's really it. Your listening habits will never be sold or tracked by me.
 
 
 > [!important]
-> With SoulOverAI being sunset, this changes things for data collection. In the future, I may add reporting to my own database, which means that data 
-> will be collected, but only data you choose to send (song, artist). When this update comes out, I will make it very clear what's changed. You can trust I won't attempt to use your data for anything you don't know about or didn't sign up for with the extension. Thanks!
+> With SoulOverAI being sunset, this changes things for data collection. In the future, I may add reporting to my own database, which means that the extension sadly will need to phone home each song you play. I think this will be a READ-only request, and I will not store it unless you report the song, and it will be made *very* clear when this happens. Currently, the project works as I've previously said. Thanks!
 
 Questions? [NuclearBlox@proton.me](mailto:NuclearBlox@proton.me)
 _You must be the only one who's ever read this... congrats!_
