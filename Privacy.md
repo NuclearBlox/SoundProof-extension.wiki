@@ -2,7 +2,7 @@
 
 ## Last updated: April 2026
 
-As I said in the description, I couldn't care less about your listening habits. I can barely keep track of my own!
+As I said in the description, I couldn't care less about your listening habits. I can barely keep track of my own! This means your data is completely secure using my favorite sophisticated security practice, which I call **"Not storing anything"**!
 
 The extension just downloads SoulOverAI's public database (basically a big list as a JSON file) and does all the comparing locally in your browser. Nothing about what you're listening to ever gets sent anywhere. I don't even have a place to put that anyway!
 
