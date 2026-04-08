@@ -1,3 +1,6 @@
+> [!note] 
+> The extension is going to have a pretty big change to the backend; this guide *should* remain the same.
+
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Adding Platform Support - Developer Guide</h1>
