@@ -1,3 +1,5 @@
-Welcome to the Check-SoulOverAI-extension wiki!
+Welcome to the SoundProof wiki!
 
-This exists to keep track of each function and how to call the utilities required for platform support!
+This exists to explain how the system works and how to appeal
+
+Or for devs, how to add platform support!
