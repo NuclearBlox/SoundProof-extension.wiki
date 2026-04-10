@@ -1,20 +1,22 @@
-# Privacy Policy — Detect & Skip AI Music
-
+# Privacy Policy — SoundProof AI Skipping and Detection (new name! so cool, I know)
 ## Last updated: April 2026
 
-As I said in the description, I couldn't care less about your listening habits. I can barely keep track of my own! This means your data is completely secure using my favorite sophisticated security practice, which I call **"Not storing anything"**!
+> [!important] 
+> If you are using the Chrome Web Store, you haven't got this update yet. Don't worry, you will be informed when it comes into effect!
 
-The extension just downloads SoulOverAI's public database (basically a big list as a JSON file) and does all the comparing locally in your browser. Nothing about what you're listening to ever gets sent anywhere. I don't even have a place to put that anyway!
+As I said in the description, I couldn't care less about your listening habits. I can barely keep track of my own! That said, things have changed a little under the hood, so let me be upfront about what's new.
 
-The only "external request" is grabbing that list — nothing is ever sent out, only saved to cross-reference.
+**The old system** used SoulOverAI's public database — the extension just downloaded a big JSON list and did all the comparing locally. Nothing ever left your browser. Simple, clean, done.
 
-Your settings (auto-skip and such) are saved in your browser. I genuinely have no idea if you have it on or off, and I don't really care! (unless it's broken, then I very much do care, please tell me!)
+**The new system **uses my own database, which means the extension will "phone home" to check songs as you listen. These are read-only requests. Think of it like asking "hey, is this song AI?" and getting a yes/no back. Nothing about you is sent, only enough to look up the song.
 
-That's really it. Your listening habits will never be sold or tracked by me. 
+The only time _anything _ personal is involved is if you vote on a track. To prevent people from voting seventeen times (you know who you are), I need some way to recognize that you've already voted, but I really don't want to and don't trust myself with storing your actual IP address. So instead, I scramble it, kind of like putting it in a blender. The blended result always looks the same for the same input, so I can tell "this person already voted" BUT there's no way to unblend it and figure out what the original was. Your actual IP never touches my database. This is the sophisticated security practice I call "if you don't have it, you can't leak it!"
 
+Your settings (auto-skip and such) are still saved locally in your browser. I have no idea if you have it on or off, and I don't really care! (unless it's broken, then I very much do care, please tell me!)
 
-> [!important]
-> With SoulOverAI being sunset, this changes things for data collection. In the future, I may add reporting to my own database, which means that the extension sadly will need to phone home each song you play. I think this should be a READ-only request, and I will not store it unless you report the song, and it will be made *very* clear when this happens. Currently, the project works as I've previously said. Thanks!
+Your listening habits will never be sold or tracked by me. The phone-home requests exist purely to check the database, not to and **never ** to build a profile of your taste in music. I don't want that anyway
+
+If the data wasn't mentioned here (or isn't obvious) I won't collect it
 
 Questions? [NuclearBlox@proton.me](mailto:NuclearBlox@proton.me)
-_You must be the only one who's ever read this... congrats!_
+You must be the only one who's ever read this... congrats!
