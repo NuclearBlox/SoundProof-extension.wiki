@@ -2,6 +2,9 @@
 
 ## Last updated: April 2026
 
+> [!TIP]
+> Since this new update is so big, this privacy policy most likely will change a lot up until release 
+
 > [!IMPORTANT]
 > If you installed this through the Chrome Web Store, you may not have this 
 > version yet. You'll be notified when the update rolls out!
