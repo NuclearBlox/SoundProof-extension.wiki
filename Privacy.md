@@ -2,25 +2,21 @@
 
 ## Last updated: April 2026
 
-> [!TIP]
-> Since this new update is so big, this privacy policy most likely will change a lot up until release 
+## The short version
 
-> [!IMPORTANT]
-> If you installed this through the Chrome Web Store, you may not have this 
-> version yet. You'll be notified when the update rolls out!
-
-I value your privacy like i value my own. pretty much "Anything with the same or more worth as your name is too much!! _(thanks for banning me over that facebook)_
-
-As I said in the description, I couldn't care less about your listening habits.
-I can barely keep track of my own! That said, things have changed a little under 
-the hood, so let me be upfront about what's new.
+I don't care what you listen to. I do care what you vote for, and if I didn't mention it here, then I don't collect it.
 
 ---
 
-## How it works now
+As I said in the description, I couldn't care less about your listening habits.
+I can barely keep track of my own! Here's exactly what's going on under the hood.
+
+---
+
+## How it works
 
 The extension phones home to check songs against my own database as you listen. 
-These are read-only lookups. think of it as asking *"hey, is this song AI?"* 
+These are read-only lookups, think of it as asking *"hey, is this song AI?"* 
 and getting a yes/no back. Only the song info is sent. Nothing that identifies 
 you is included in these requests.
 
@@ -28,68 +24,57 @@ you is included in these requests.
 
 ## What gets stored (and what doesn't)
 
-**Your listening history:** Never stored. There is no log of what you've listened 
-to. The song lookup happens and then it's gone. I have no idea what you've been 
-playing, and I genuinely don't want to know.
+**Your listening history:** Never stored. There is no log of what you've listened to 
+to. The song lookup happens, and then it's gone. I have no idea what you've been 
+playing, and I genuinely don't care.
 
 **Your votes:** If you vote on a track, that vote is stored (that's kind of the 
-point!) But to prevent people from voting seventeen times (you know who you are), 
-I need *some* way to know you've already voted. I really don't want to store 
-your IP address raw, and frankly I don't trust myself with it, so instead I 
-scramble it kind of like putting it in a blender.
+point!) To prevent people from voting seventeen times (you know who you are), I 
+need *some* way to know you've already voted. I could have gone the account route 
+(Google, Microsoft, whatever) but that felt like a much bigger ask than this 
+extension warrants, and frankly, I don't want that responsibility. Using your IP 
+instead means you can just install and go, no sign-up, no linked identity, 
+nothing that follows you around the internet.
 
-The blended result always looks the same for the same input, so I can tell 
-"this person already voted," but there's no way to unblend it and figure out 
-what the original IP was. **Your actual IP address never touches my database.** 
-This is the sophisticated security practice I call *"if you don't have it, 
-you can't leak it!"*
+As an extra layer of security, your IP is scrambled the moment it arrives
+. Think of it like blending fruits. The result always looks the same for the same 
+fruits, but if you only have the smoothie, you can never work out what went into 
+it. So even in the worst-case scenario, nobody can link anything back to you. 
+Your actual IP never touches the database.
 
-**When does my IP get sent?** Only when you hover over the vote button so the 
-extension can check if you've already voted before you even click. If you never 
-hover, it never gets sent. Most people will never trigger this often.
-
----
-
-## Data requests and deletion
-
-**Want your data deleted?**
-I'll remove the record that links your vote back to you but the vote itself 
-stays. Honestly, two reasons: first, going through and removing every individual 
-vote would be a nightmare. Second, and more importantly, once the link is gone, 
-it's genuinely impossible for anyone (including me) to know that vote ever 
-came from you. The vote becomes completely anonymous the moment I delete the 
-association. So you're not really losing anything by the vote staying there!
-
-**Want to see what I have on you?**
-Since I never store your IP directly, I have no way to look up your data myself. 
-You'll need to provide your IP address in the request so I can find the 
-(hashed) record associated with it. I know that's a little awkward... it's the 
-tradeoff for not storing it in the first place.
-
-Send requests to: [NuclearBlox@proton.me](mailto:NuclearBlox@proton.me)
+**The vote ledger** is cleared periodically. Once it's gone, there is genuinely 
+no record that you ever voted at all, not even for me. The vote scores 
+themselves stay since that's the whole point, but the link between you and your 
+vote disappears completely. I don't really care if someone votes twice four 
+months apart anyway.
 
 ---
 
 ## Your settings
 
 Auto-skip preferences and anything else you configure are saved locally in your 
-browser. I have no idea if you have auto-skip on or off, and I don't need to! 
-(Unless it's broken then I very much care, please tell me!!)
+browser. I have no idea if you have auto-skip on or off, and I don't care! 
+(Unless it's broken... then I very much care, please tell me.)
 
 ---
 
-## The short version
+## Data requests and deletion
 
-- Listening history: **never stored, never.**
-- Song lookups: song info only, **nothing identifying you.**
-- IP address: only sent on **hover over the vote button, and never stored raw.**
-- Votes: stored, but your IP is **salted, hashed, and unrecoverable.**
-- Settings: **local only, never leaves your device.**
-- Your data: **never sold, never used to profile you.**
-- Anything not mentioned here? **I'm not collecting it.**
+**Want your data deleted?**
+Your vote will stay, but any evidence that you ever voted will be gone. As far 
+As the database is concerned, that vote came from nobody.
+
+**Want to see what I have on you?**
+Since I never store your IP directly, I have no way to look up your data myself. 
+You'll need to provide your IP address in the request so I can find the 
+(scrambled) record associated with it. I know that's a little awkward, but it's the 
+tradeoff for not storing it in the first place.
+
+Send requests to: [NuclearBlox@proton.me](mailto:NuclearBlox@proton.me)
 
 ---
+
 
 Questions? [NuclearBlox@proton.me](mailto:NuclearBlox@proton.me)
 
-*You must be the only one who's ever read this far... congrats but... you _must_ be procrastinating something.*
+*You must be the only one who's ever read this far... congrats!... but you must be _procrastinating something_*
