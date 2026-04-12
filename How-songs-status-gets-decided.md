@@ -3,15 +3,14 @@
 ## Last updated: April 2026
 
 > [!important]
-> Hey! Looks like you clicked the button that lets me brag! If you're here to appeal you can click the button in the bottom right of the UI, or since you're already here, go to [Appeals!](https://github.com/NuclearBlox/SoundProof-extension/wiki/Appealing-an-incorrect-rating) Reading this
+> Hey! Looks like you clicked the button that lets me brag! If you're here to appeal, you can click the button in the bottom right of the UI, or since you're already here, go to [Appeals!](https://github.com/NuclearBlox/SoundProof-extension/wiki/Appealing-an-incorrect-rating) Reading this
 > section can help you in understanding appealing though!
 
 ## The basics
 
 When a song plays, SoundProof checks the artist against the database. Everyone 
 who's ever voted on that artist contributes to the result you see. Think of it 
-like a tug of war — human votes pull one way, AI votes pull the other, and the 
-winning side's percentage is what gets displayed.
+like a tug of war, human votes pull one way, AI votes pull the other, so the percent represents how close they are to their side of the bar, NOT just their votes out of the total. For example, 50/50 is 0% 
 
 There are no secret scores, no algorithm deciding anything behind the scenes. 
 It's just votes.
@@ -32,10 +31,7 @@ way. This happens when:
 - There are 5 or fewer votes total
 - If you see this, just vote for what you think! The point is having a percent, so even just a feeling is enough!
 
-These won't be autoskipped since that wouldn't be too fair
-
-*Example: Tame Impala showing 18% Human with 10 human vs 7 AI votes close enough 
-that we'd rather say Lean Human than commit to a full result.*
+NOTE: In the case where a song has under 5 votes, autoskip **will not skip it**; this is to prevent 1 person getting a song fully blocked. If you see it didn't skip at your set percent, vote!
 
 
 ### ![Human](https://github.com/NuclearBlox/SoundProof-extension/blob/main/Badges/Human.png) and ![AI](https://github.com/NuclearBlox/SoundProof-extension/blob/main/Badges/AI.png) Human / AI
@@ -43,8 +39,7 @@ The community is confident. This means:
 - The winning side has **75% or more** of total votes, **and**
 - There are **more than 5 votes** total
 
-At this point, the result is solid enough to act on. If you have auto-skip 
-Enabled, AI artists will be skipped automatically based on your threshold. You can vote against it, or if it feels targeted/a mistake, go to [Appeals!](https://github.com/NuclearBlox/SoundProof-extension/wiki/Appealing-an-incorrect-rating)
+At this point, the result is solid enough to be confident enough to just say it like it is. You can vote against it, or if it feels targeted/a mistake, go to [Appeals!](https://github.com/NuclearBlox/SoundProof-extension/wiki/Appealing-an-incorrect-rating)
 
 
 ### ![Human Verified](https://github.com/NuclearBlox/SoundProof-extension/blob/main/Badges/HumanVerified.png) and ![AI Verified](https://github.com/NuclearBlox/SoundProof-extension/blob/main/Badges/AIVerified.png) Verified
@@ -54,7 +49,9 @@ is closed; the result won't change unless someone successfully appeals it. (We c
 The existing votes are still visible, but no new ones can be added. A verified 
 The result is the most reliable rating on the platform.
 
-Verified results can still be appealed — in fact, an incorrectly verified result 
+NOTE: If the votes align with the verified badge, the percent will stay the same! So if you are fine with 90% AI music, they won't be skipped. If the artist got verified via appeal, it will be set to 100%
+
+Verified results can still be appealed; in fact, an incorrectly verified result 
 is more important to catch than an incorrectly community-voted result, since this is what 
 most people's auto-skip is acting on. If you think we got it wrong, 
 [appeal it](https://github.com/NuclearBlox/SoundProof-extension/wiki/Appealing-an-incorrect-rating).
@@ -83,7 +80,7 @@ Available on any result, locked or not.
 You don't need an account. Just hit Human or AI, and your vote is counted. If 
 you've already voted, the button will show your previous choice. It doesn't matter how confident you are. or your philosophy. If you think using some AI is still human, vote human. If using any AI is AI, vote AI! Diverse opinions get better results!
 
-Votes can go either way — if an artist is sitting at Lean AI and enough people 
+Votes can go either way if an artist is sitting at Lean AI, and enough people 
 vote Human, it'll shift. Nothing is permanent until it's verified.
 
 If an artist isn't in the database yet, your vote adds them. First vote gets 
@@ -94,7 +91,7 @@ them on the map.
 
 Verified status is awarded through the appeal process after a manual review. 
 If you're an artist and want to get verified before anyone rates you wrong, 
-You can vote for yourself and then appeal with proof — we'll lock it based on 
+You can vote for yourself and then appeal with proof, we'll lock it based on 
 whatever you argued for.
 
 For everything about appeals, see: 
