@@ -108,7 +108,7 @@ same artist keeps showing up over and over, expect us to start skimming faster.
 **Outcomes:** If your appeal is successful, the rating gets updated and locked. If it isn't, we'll tell you why. Nobody else gets notified (we 
 don't have anyone else's email)
 
-
+Oh, and please try not to be too mean! We are trying to help you and are not used to being a support team, so if we seem to be acting in bad faith remember [Hanlon’s Razor!](https://www.google.com/search?q=Hanlon%E2%80%99s+Razor&oq=never+att&gs_lcrp=EgZjaHJvbWUqBwgBEAAYgAQyDAgAEAAYQxiABBiKBTIHCAEQABiABDIMCAIQABhDGIAEGIoFMgYIAxBFGDkyDAgEEAAYQxiABBiKBTIHCAUQABiABDIHCAYQABiABDIHCAcQABiABDIMCAgQABhDGIAEGIoFMgcICRAAGIAE0gEIMjkwNWowajmoAgawAgHxBcPAhbcnl57T&sourceid=chrome&ie=UTF-8&ved=2ahUKEwicxq_rh-mTAxVQFjQIHZvRE60QgK4QegYIAQgAEAM) if we are being to frustrating feel free to email me (just go through appeals first!)
 ## Ready to appeal?
 
 [Submit an appeal →](#) [SoundProof appeals](https://tally.so/r/pb7461)
