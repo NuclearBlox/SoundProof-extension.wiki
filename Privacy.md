@@ -2,16 +2,16 @@
 
 ## Last updated: April 2026
 
-## The short version
-
-I don't care what you listen to. I do care what you vote for, and if I didn't mention it here, then I don't collect it.
-
----
-
 As I said in the description, I couldn't care less about your listening habits.
 I can barely keep track of my own! Here's exactly what's going on under the hood.
 
 ---
+
+## The short version
+
+I don't care what you listen to. I do care what you vote for, and if I didn't mention it here, then I don't collect it.
+
+The long version:
 
 ## How it works
 
@@ -31,7 +31,7 @@ playing, and I genuinely don't care.
 **Your votes:** If you vote on a track, that vote is stored (that's kind of the 
 point!) To prevent people from voting seventeen times (you know who you are), I 
 need *some* way to know you've already voted. I could have gone the account route 
-(Google, Microsoft, whatever) but that felt like a much bigger ask than this 
+(Google, Microsoft, whatever) But that felt like a much bigger ask than this 
 extension warrants, and frankly, I don't want that responsibility. Using your IP 
 instead means you can just install and go, no sign-up, no linked identity, 
 nothing that follows you around the internet.
