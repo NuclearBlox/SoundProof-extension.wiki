@@ -112,5 +112,6 @@ Oh, and please try not to be too mean! We are trying to help you and are not use
 ## Ready to appeal?
 
 [Submit an appeal →](#) [SoundProof appeals](https://tally.so/r/pb7461)
+If you don't care for privacy, you could also make a [Public appeal](https://github.com/NuclearBlox/SoundProof-extension/discussions/categories/public-appeals), but these might not be looked at as much
 
 Questions first? [NuclearBlox@proton.me](mailto:NuclearBlox@proton.me)
