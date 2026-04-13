@@ -5,8 +5,8 @@
 > [!IMPORTANT] 
 > Hey, even if you just hit appeal out of curiosity, read this!
 > You don't have to be certain that something is wrong to appeal. If you're a fan who 
-> thinks an artist got a raw deal, that's enough. Appeals aren't just for the 
-> artists themselves; anyone can submit one on an artist's behalf.
+> thinks an artist got the short end of the stick, that's enough. Appeals aren't just for the 
+> artists themselves; anyone can submit one on an artist's behalf!
 
 
 > [!NOTE]
