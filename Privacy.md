@@ -36,7 +36,7 @@ extension warrants, and frankly, I don't want that responsibility. Using your IP
 Instead, it means you can just install and go, no sign-up, no linked identity, 
 nothing that follows you around the internet.
 
-As an extra layer of security, your IP is scrambled the moment it arrives
+As an extra layer of security, your IP is scrambled (with a salted hash) the moment it arrives
 . Think of it like blending fruits. The result always looks the same for the same 
 fruits, but if you only have the smoothie, you can never work out what went into it 
 it. So even in the worst-case scenario, nobody can link anything back to you. 
