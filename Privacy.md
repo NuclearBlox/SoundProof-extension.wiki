@@ -7,9 +7,10 @@ I can barely keep track of my own! Here's exactly what's going on under the hood
 
 ---
 
-## The short version
+> [!note]
+> The short version is: keeping data safe is annoying, and I don't want to do it, so I don't collect your data. The only data collected is what you vote for (kinda the point!), and that data is fully anonymised, aka I know someone voted "dragonite" as AI, and no matter how upset I am about that, I can't tell who did it. This also means I can't sell it!
 
-I don't care what you listen to. I do care what you vote for, and if I didn't mention it here, then I don't collect it.
+
 
 The long version:
 
