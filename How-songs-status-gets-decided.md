@@ -6,6 +6,10 @@
 > Hey! Looks like you clicked the button that lets me brag! If you're here to appeal, you can click the button in the bottom right of the UI, or since you're already here, go to [Appeals!](https://github.com/NuclearBlox/SoundProof-extension/wiki/Appealing-an-incorrect-rating) Reading this
 > section can help you in understanding appealing though!
 
+## FAQ:
+
+huh its brand new, so no questions have been asked at all! (don't worry, this is going to be filled out soon!)
+
 ## The basics
 
 When a song plays, SoundProof checks the artist against the database. Everyone 
