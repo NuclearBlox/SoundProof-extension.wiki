@@ -21,7 +21,6 @@ These are read-only lookups, think of it as asking *"hey, is this song AI?"*
 and getting a yes/no back. Only the song info is sent. Nothing that identifies 
 you is included in these requests.
 
----
 
 ## What gets stored (and what doesn't)
 
@@ -34,12 +33,12 @@ point!) To prevent people from voting seventeen times (you know who you are), I
 need *some* way to know you've already voted. I could have gone the account route 
 (Google, Microsoft, whatever) But that felt like a much bigger ask than this 
 extension warrants, and frankly, I don't want that responsibility. Using your IP 
-instead means you can just install and go, no sign-up, no linked identity, 
+Instead, it means you can just install and go, no sign-up, no linked identity, 
 nothing that follows you around the internet.
 
 As an extra layer of security, your IP is scrambled the moment it arrives
 . Think of it like blending fruits. The result always looks the same for the same 
-fruits, but if you only have the smoothie, you can never work out what went into 
+fruits, but if you only have the smoothie, you can never work out what went into it 
 it. So even in the worst-case scenario, nobody can link anything back to you. 
 Your actual IP never touches the database.
 
@@ -49,7 +48,6 @@ themselves stay since that's the whole point, but the link between you and your
 vote disappears completely. I don't really care if someone votes twice four 
 months apart anyway.
 
----
 
 ## Your settings
 
@@ -57,7 +55,6 @@ Auto-skip preferences and anything else you configure are saved locally in your
 browser. I have no idea if you have auto-skip on or off, and I don't care! 
 (Unless it's broken... then I very much care, please tell me.)
 
----
 
 ## Data requests and deletion
 
@@ -73,8 +70,8 @@ tradeoff for not storing it in the first place.
 
 Send requests to: [NuclearBlox@proton.me](mailto:NuclearBlox@proton.me)
 
----
-
+## How could this change?
+Well, I'll go out and make my life significantly harder and say that data collection on **you** will not change meaningfully without letting you know. meaningfully meaning giving me more data than you signed up for to give. For example, I may start tracking what song got an artist reported or similar, but anything that gives more data about you, I will inform you about. Also, if the service doesn't need it, I'm not going to collect it. Storing data is money I don't want to spend
 
 Questions? [NuclearBlox@proton.me](mailto:NuclearBlox@proton.me)
 
