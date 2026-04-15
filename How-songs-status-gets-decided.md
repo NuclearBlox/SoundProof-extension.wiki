@@ -8,7 +8,14 @@
 
 ## FAQ:
 
-huh its brand new, so no questions have been asked at all! (don't worry, this is going to be filled out soon!)
+### Q: Its 100% yet didn't auto skip. why? 
+A: To prevent one person from blacklisting an artist for everyone, autoskip only actually skips once there is a total of 5 votes
+
+### Q: I voted, but it says I didn't
+A: For privacy (but mostly storage) reasons, the votes ledger is cleared every once in a while. Your vote **wasnt deleted** but the link between the vote and you was.
+
+### Q: Why is an artist, by a bad person, rated "human."
+A: SoundProof only cares about AI, even if it was someone so terrible they made Dragonite diss tracks, that's not our job. Report it to the platform.
 
 ## The basics
 
