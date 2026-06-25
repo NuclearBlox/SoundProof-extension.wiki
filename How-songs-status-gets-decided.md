@@ -9,7 +9,7 @@
 ## FAQ:
 
 ### Q: Its 100% yet didn't auto skip. why? 
-A: To prevent one person from blacklisting an artist for everyone, autoskip only actually skips once there is a total of 5 votes
+A: To prevent one person from blacklisting an artist for everyone, autoskip only actually skips once the song has enough votes. you can set this in the menu! It defaults to 3. Currently, I use 2, but it's up to you!
 
 ### Q: I voted, but it says I didn't
 A: For privacy (but mostly storage) reasons, the votes ledger is cleared every once in a while. Your vote **wasnt deleted** but the link between the vote and you was. If you just voted and it didn't register, that's a bug! Please tell me in issues or [NuclearBlox@proton.me](mailto:NuclearBlox@proton.me)
