@@ -1,6 +1,6 @@
 # Privacy Policy — SoundProof AI Detection
 
-## Last updated: April 2026
+## Last updated: August 2026
 
 As I said in the description, I couldn't care less about your listening habits.
 I can barely keep track of my own! Here's exactly what's going on under the hood.
@@ -8,7 +8,7 @@ I can barely keep track of my own! Here's exactly what's going on under the hood
 ---
 
 > [!note]
-> The short version is: keeping data safe is annoying, and I don't want to do it, so I don't collect your data. The only data collected is what you vote for (kinda the point!), and that data is fully anonymised, aka I know someone voted "dragonite" as AI, and no matter how upset I am about that, I can't tell who did it. This also means I can't sell it!
+> The short version is: keeping data safe is annoying, and I don't want to do it, so I don't collect your data. The only data collected is what you vote for (kinda the point!), and that data is fully anonymised, aka I know someone voted "dragonite" as AI, and no matter how upset I am about that, I can't tell who did it. This also means I can't sell your listening habits!
 
 
 
@@ -17,16 +17,17 @@ The long version:
 ## How it works
 
 The extension phones home to check songs against my own database as you listen. 
-These are read-only lookups, think of it as asking *"hey, is this song AI?"* 
+These are read-only lookups; think of it as asking *"hey, is this song AI?"* 
 and getting a yes/no back. Only the song info is sent. Nothing that identifies 
 you is included in these requests.
 
 
 ## What gets stored (and what doesn't)
 
-**Your listening history:** Never stored. There is no log of what you've listened to 
+**Your listening history:** Never stored off device. There is no log of what you've listened to 
 to. The song lookup happens, and then it's gone. I have no idea what you've been 
-playing, and I genuinely don't care.
+playing, and I genuinely don't care. Note: SoundProof now caches artists you tend to listen to on your device. This data remains on your device
+and results in the server seeing less of your listening habits, not more. (It's also a lot cheaper to manage on our end) This cache also expires after a while to stay up to date (or whenever you interact with the voting menu)
 
 **Your votes:** If you vote on a track, that vote is stored (that's kind of the 
 point!) To prevent people from voting seventeen times (you know who you are), I 
@@ -71,7 +72,7 @@ tradeoff for not storing it in the first place.
 Send requests to: [NuclearBlox@proton.me](mailto:NuclearBlox@proton.me)
 
 ## How could this change?
-Well, I'll go out and make my life significantly harder and say that data collection on **you** will not change meaningfully without letting you know. meaningfully meaning giving me more data than you signed up for to give. For example, I may start tracking what song got an artist reported or similar, but anything that gives more data about you, I will inform you about. Also, if the service doesn't need it, I'm not going to collect it. Storing data is money I don't want to spend
+Well, I'll go out and make my life significantly harder and say that data collection on **you** will not change meaningfully without letting you know. Meaningfully, meaning giving me more data than you signed up for to give. For example, I may start tracking what song got an artist reported or similar, but anything that gives more data about you, I will inform you about. Also, if the service doesn't need it, I'm not going to collect it. Storing data is money I don't want to spend
 
 Questions? [NuclearBlox@proton.me](mailto:NuclearBlox@proton.me)
 
