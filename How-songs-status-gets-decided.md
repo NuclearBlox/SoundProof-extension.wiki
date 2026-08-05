@@ -21,11 +21,9 @@ A: SoundProof only cares about AI, even if it was someone so terrible they made 
 
 When a song plays, SoundProof checks the artist against the database. Everyone 
 who's ever voted on that artist contributes to the result you see. Think of it 
-like a tug of war, human votes pull one way, AI votes pull the other, so the percent represents how close they are to their side of the bar, NOT just their votes out of the total. For example, 50/50 is 0% 
+like a tug of war: human votes pull one way, AI votes pull the other, so the percent represents how close they are to their side of the bar, NOT just their votes out of the total. For example, 50/50 is 0% 
 
-There are no secret scores, no algorithm deciding anything behind the scenes. 
-It's just votes.
-
+Rarely, an artist's badge may not represent their current rating. This is because, to save on API use, SoundProof will cache some scores. This cache updates periodically or whenever you interact with the popup. You usually won't notice this but may sometimes see it
 
 ## The badges
 
