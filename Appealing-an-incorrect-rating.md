@@ -1,6 +1,9 @@
 # Appeals — SoundProof AI Detection
 
-## Last updated: April 2026
+## Last updated: August 2026
+
+> [!NOTE]
+> This was written in a rush and needs to be redone with more care. I don't like it, so feel free to skip reading it and go straight to [SoundProof appeals](https://tally.so/r/pb7461)
 
 > [!IMPORTANT] 
 > Hey, even if you just hit appeal out of curiosity, read this!
