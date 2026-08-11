@@ -2,6 +2,10 @@
 
 ## Last updated: April 2026
 
+> [!note]
+> Needs updating to include the new Blacklisting and Whitelisting features. Though to explain them quickly. Blacklisted songs will never play *for you*; they will always be personally blocked. Whitelist is the opposite. To remove a song from your blacklist, you must put your percent above 100% as this disables soundproof
+
+
 > [!important]
 > Hey! Looks like you clicked the button that lets me brag! If you're here to appeal, you can click the button in the bottom right of the UI, or since you're already here, go to [Appeals!](https://github.com/NuclearBlox/SoundProof-extension/wiki/Appealing-an-incorrect-rating) Reading this
 > section can help you in understanding appealing though!
