@@ -1,4 +1,4 @@
-Since SoundProof has actual users (still hard to believe) so we need to catch bugs before release rather than relying solely day to day personal use. 
+Since SoundProof has actual users (still hard to believe) we need to catch bugs before release rather than relying solely day to day personal use. 
 
 > [!NOTE]
 > This wiki page is a bit rushed and needs to be refined.
