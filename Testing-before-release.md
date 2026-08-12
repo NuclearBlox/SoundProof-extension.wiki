@@ -9,8 +9,11 @@ Since SoundProof has actual users (still hard to believe) so we need to catch bu
 ## When adding platform support
 SoundProof has most of its functions operating outside of platform scripts, so most of your testing can focus on the specific platform you have added. Make sure your platform can handle these test
 
-AI detection: When playing a song does SoundProof *always* return its current rating make sure to test for when playing albums
-Auto skip: Sound SoundProof skip an AI song when it should
+* AI detection: When playing a song does SoundProof *always* return its current rating make sure to test for when playing albums
+* Auto skip: Sound SoundProof skip an AI song when it should
+
+> [!NOTE]
+> If these work, Black/Whitelisting should work since it relies on the same values, but it's worthwhile to test it briefly too. If you find an issue, it's likely not with your platform script, so report it!
 
 Stress testing
 * Does SoundProof still work if you sporadically skip forward and backward at random?
