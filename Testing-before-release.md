@@ -35,4 +35,8 @@ Quicker way to get to sites or playlists you need to test on
 [Apple Music](https://music.apple.com/us/new)
 [SoundCloud](https://soundcloud.com/)
 > [!TIP]
-> `Ctrl/Cmd + Click` on these links to open them in a new tab. its quicker!
+> `Ctrl/Cmd + Click` on these links to open them in a new tab. It's quicker!
+
+### Playlist
+[Youtube music](https://music.youtube.com/playlist?list=PLfHImvLlXi4Tx7vZGTFmCNfbkXgfqkjKO&si=RocfrBdAriM6c8MN)
+... I don't use any other platforms! If you have a testing playlist, please share it!
