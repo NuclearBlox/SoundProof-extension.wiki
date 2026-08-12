@@ -22,6 +22,15 @@ Stress testing
 > It is highly useful if you make a playlist with a few AI songs and a few human to make testing quicker.
 
 ## When changing core logic
-SoundProof supports 4 platforms YouTube music, Spotify, SoundCloud and Apple music
+SoundProof supports 4 platforms: YouTube Music, Spotify, SoundCloud, and Apple Music
 
-While no update that breaks platform support will be published it is imperative that YouTube music remains functional since most of our users are on it. No matter what youve changed thoroughly making sure YouTube music still works. Most times if YouTube music works other platforms will. Still make sure to check that all platforms detection, skipping and voting remain functional
+While no update that breaks platform support will be published, it is imperative that YouTube Music remains functional since most of our users are on it. No matter what you've changed, thoroughly make sure YouTube Music still works. Most times, if YouTube Music works, other platforms will. Still make sure to check that all platforms' detection, skipping, and voting remain functional. Test everything previously mentioned as well as LeanAI skipping, Verified skipping, 101% threshold disabling, Blacklist, Whitelist, Skipping for local lists, and anything relating to your change. Not testing everything here can and has gotten bugs into production, so we are trying to avoid making the same mistake twice!
+
+## Testing shortcuts
+Quicker way to get to sites or playlists you need to test on
+
+### Sites
+[Youtube Music](https://music.youtube.com/)
+[Spotify](https://open.spotify.com/album/5WulAOx9ilWy1h8UGZ1gkI)
+[Apple Music](https://music.apple.com/us/new)
+[SoundCloud](https://soundcloud.com/)
