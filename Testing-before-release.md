@@ -34,3 +34,6 @@ Quicker way to get to sites or playlists you need to test on
 [Spotify](https://open.spotify.com/album/5WulAOx9ilWy1h8UGZ1gkI)
 [Apple Music](https://music.apple.com/us/new)
 [SoundCloud](https://soundcloud.com/)
+
+> [!TIP]
+> `Ctrl/Cmd + Click` on these links to open them in a new tab. its quicker!
